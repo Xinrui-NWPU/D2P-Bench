@@ -1,0 +1,11 @@
+# Do not publish benchmark answers or evaluator internals.
+*patch*
+gold_patch.diff
+grade.py
+tests/
+gt/
+
+# Audit packages intentionally publish their evaluator patches.
+!complete_examples/**/evaluator/*.patch
+!complete_examples/**/source_snapshot/tests/
+!complete_examples/**/source_snapshot/tests/**

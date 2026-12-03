@@ -1,0 +1,10 @@
+topic,task_id,repository,difficulty,summary
+Functional Correctness,fmtlib__fmt-1390,fmt,Medium,UTF-8 input validation
+State Handling Defects,catchorg__Catch2-2723,Catch2,Easy,Assertion-state reset
+Error Handling,jqlang__jq-2654,jq,Easy,Distinct process exit codes
+New API,fmtlib__fmt-1407,fmt,Easy,Public formattability trait
+Feature Extension,simdjson__simdjson-543,simdjson,Hard,No-exception file loading
+Toolchain Support,ponylang__ponyc-671,ponyc,Medium,Runtime library rpath generation
+Code Conventions,nlohmann__json-1769,json,Const-correctness of json_pointer
+Code Conventions,facebook__zstd-1532,zstd,Medium,Parameter-function naming consistency
+Test Infrastructure,nlohmann__json-2352,json,Hard,Controlled private-member test access

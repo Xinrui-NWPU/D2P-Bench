@@ -1,0 +1,13 @@
+{
+  "task_id": "jqlang__jq-2654",
+  "task_type": "Defect Repair",
+  "subcategory": "Error Handling",
+  "difficulty": "Easy",
+  "repository": "jqlang/jq",
+  "base_commit": "c077b95ba2dcaafee39e302cc086bf99fa9248d0",
+  "agent_input": "agent_input/",
+  "source_snapshot": "source_snapshot/",
+  "evaluator": "evaluator/",
+  "public_test": "evaluator/test.patch",
+  "reference_fix": "evaluator/fix.patch"
+}
